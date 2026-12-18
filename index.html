@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Negocio 2</title>
+<meta name="description" content="Treino com metodo e consequencia — ">
+<style>
+:root{ --bg:#f6f1e7; --fg:#1a1a1a; --muted:#6a6a6a; --line:#e6e0d2; --display:'Georgia',serif; --body:system-ui,-apple-system,Segoe UI,sans-serif; }
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);line-height:1.5}
+.wrap{max-width:1080px;margin:0 auto;padding:48px 24px}
+header{display:flex;align-items:center;justify-content:space-between;padding-bottom:24px;border-bottom:1px solid var(--line)}
+header h1{font-family:var(--display);font-size:1.4rem;margin:0}
+nav a{margin-left:16px;text-decoration:none;color:var(--fg);font-weight:600}
+.hero{padding:64px 0;text-align:center}
+.hero h2{font-family:var(--display);font-size:clamp(2rem,5vw,3.5rem);margin:0 0 16px;line-height:1.1}
+.hero p{font-size:1.15rem;color:var(--muted);max-width:640px;margin:0 auto 32px}
+.btn{display:inline-block;padding:14px 28px;background:var(--fg);color:var(--bg);text-decoration:none;border-radius:999px;font-weight:600}
+section{padding:48px 0;border-top:1px solid var(--line)}
+section h3{font-family:var(--display);font-size:2rem;margin:0 0 24px}
+.services{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.services li{padding:20px;border:1px solid var(--line);border-radius:12px}
+.services li strong{display:block;margin-bottom:6px}
+.steps{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.steps li{padding:20px;border:1px solid var(--line);border-radius:12px}
+.steps li .num{display:inline-block;font-family:var(--display);font-size:1.4rem;color:var(--muted)}
+.cta{text-align:center}
+.faq-item{padding:14px 0;border-bottom:1px solid var(--line)}
+.faq-item summary{cursor:pointer;font-weight:600}
+footer{padding:32px 0;color:var(--muted);font-size:.9rem;text-align:center;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header><h1>Negocio 2</h1><nav><a href="#servicos">Modalidades</a><a href="#passos">Como funciona</a><a href="#faq">FAQ</a><a href="#contato">Contato</a></nav></header>
+<section class="hero"><h2>Treino com metodo e consequencia</h2><p></p><a href="#contato" class="btn">Conhecer a academia</a></section>
+<section id="servicos"><h3>Modalidades</h3><ul class="services"><li><strong>Musculacao</strong><span>Equipamentos completos e profissionais no piso.</span></li><li><strong>Aulas coletivas</strong><span>Do iniciante ao avancado, em horarios que cabem na sua semana.</span></li><li><strong>Personal trainer</strong><span>Acompanhamento individual com avaliacao periodica.</span></li></ul></section>
+<section id="passos"><h3>Como funciona</h3><ol class="steps"><li><span class="num">1</span><strong>Avaliacao</strong><span>Conversa inicial, medidas e objetivo.</span></li><li><span class="num">2</span><strong>Plano</strong><span>Treino montado para sua rotina.</span></li><li><span class="num">3</span><strong>Evolucao</strong><span>Ajustes e reavaliacao mensal.</span></li></ol></section>
+<section id="faq"><h3>Perguntas frequentes</h3><details class="faq-item"><summary>Posso experimentar antes de matricular?</summary><p>Sim, agende uma aula experimental sem compromisso.</p></details><details class="faq-item"><summary>Atende iniciantes?</summary><p>Atende, com acompanhamento de profissional desde o primeiro treino.</p></details></section>
+<section id="contato" class="cta"><h3>Vamos conversar?</h3><a href="#contato" class="btn">Conhecer a academia</a></section>
+<footer>© 2026 Negocio 2</footer>
+</div>
+</body>
+</html>

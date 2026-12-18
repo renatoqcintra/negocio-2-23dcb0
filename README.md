@@ -1,2 +1,3 @@
-# negocio-2-23dcb0
-Negocio 2 — site gerado
+# Negocio 2
+
+Site gerado pela Fabrica.
